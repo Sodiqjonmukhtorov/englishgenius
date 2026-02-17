@@ -1,0 +1,8 @@
+{
+  "name": "EnglishGenius Dashboard",
+  "description": "Modern language learning dashboard with vocabulary mastery focus.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
