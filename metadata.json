@@ -1,8 +1,10 @@
 {
-  "name": "EnglishGenius Dashboard",
-  "description": "Modern language learning dashboard with vocabulary mastery focus.",
+  "name": "EnglishGenius Mastery Hub",
+  "description": "Premium vocabulary learning platform with batch management and written exam modules.",
   "requestFramePermissions": [
     "camera",
     "microphone"
-  ]
+  ],
+  "version": "1.0.0",
+  "author": "EnglishGenius"
 }
